@@ -1,1 +1,1 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Machine+Learning+Enthusiast;LLM+Researcher;Graphics+Programming)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=200&section=header&text=Mahan%20Mohammadi&fontSize=50&fontColor=ffffff"/>
