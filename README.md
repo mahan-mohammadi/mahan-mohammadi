@@ -11,4 +11,4 @@
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia)
 
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mahan-mohammadi&show_icons=true&theme=tokyonight)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahan-mohammadi&theme=github_dark)
