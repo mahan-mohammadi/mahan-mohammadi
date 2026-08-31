@@ -9,3 +9,8 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia)
+
+
+![Visitors](https://komarev.com/ghpvc/?username=mahan-mohammadi&color=blue)
+
+![snake animation](https://raw.githubusercontent.com/mahan-mohammadi/mahan-mohammadi/output/github-contribution-grid-snake.svg)
