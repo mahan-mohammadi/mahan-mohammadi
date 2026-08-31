@@ -1,3 +1,1 @@
-![](https://raw.githubusercontent.com/mahan-mohammadi/github_stats/refs/heads/master/generated/overview.svg#gh-dark-mode-only)
-![](https://raw.githubusercontent.com/mahan-mohammadi/github_stats/refs/heads/master/generated/overview.svg#gh-light-mode-only)
-
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Machine+Learning+Enthusiast;LLM+Researcher;Graphics+Programming)](https://git.io/typing-svg)
