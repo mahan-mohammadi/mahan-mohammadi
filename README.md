@@ -6,8 +6,6 @@
 ![GitHub Streak](https://streak-stats.demolab.com?user=mahan-mohammadi&theme=tokyonight)
 
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mahan-mohammadi&theme=tokyo-night)
-
 ## 🛠️ Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
