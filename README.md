@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=200&section=header&text=Mahan%20Mohammadi&fontSize=50&fontColor=ffffff"/>
-
 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahan-mohammadi&theme=github_dark)
 
