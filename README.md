@@ -11,6 +11,3 @@
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia)
 
 
-![Visitors](https://komarev.com/ghpvc/?username=mahan-mohammadi&color=blue)
-
-![snake animation](https://raw.githubusercontent.com/mahan-mohammadi/mahan-mohammadi/output/github-contribution-grid-snake.svg)
