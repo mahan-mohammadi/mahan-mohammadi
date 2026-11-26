@@ -4,10 +4,6 @@
   <img alt="GitAscii Profile" src="https://raw.githubusercontent.com/mahan-mohammadi/mahan-mohammadi/gitascii/profiles/default/dark.svg" width="100%">
 </picture>
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahan-mohammadi&theme=github_dark)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=mahan-mohammadi&theme=tokyonight)
-
 
 ## 🛠️ Technologies
 
