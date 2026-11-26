@@ -11640,19 +11640,24 @@
       },
       "size": {
         "width": 800,
-        "height": 256
+        "height": 340
       },
       "config": {
         "repoCardHeight": 52,
         "selectedRepos": [
           "Kuwahara-Filter",
           "graphics",
-          "msh"
+          "msh",
+          "texture-generator",
+          "Procedural-Terrain-Generator",
+          "mandelbulb"
         ],
         "showRepoLanguage": false,
         "backgroundColor": "github-auto",
         "animationType": "slide-down",
-        "animationPreviewKey": 5
+        "animationPreviewKey": 5,
+        "maxRepos": 6,
+        "repoViewMode": "grid"
       },
       "locked": false,
       "visible": true,
@@ -11674,7 +11679,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1795723986995_qbrd8",
-    "updatedAt": "2026-11-26T20:13:11.635Z"
+    "revision": "rev_1795724192629_3ctbp",
+    "updatedAt": "2026-11-26T20:16:34.835Z"
   }
 }

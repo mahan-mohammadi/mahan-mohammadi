@@ -1,5 +1,5 @@
 
-<svg width="800" height="892" viewBox="0 0 800 892" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="800" height="976" viewBox="0 0 800 976" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Teko:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fira+Code:wght@300..700&amp;family=Inter+Tight:ital,wght@0,100..900;1,100..900&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Outfit:wght@100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap');
 
@@ -656,27 +656,72 @@
         </style>
       
       
-      <rect class="gitascii-canvas-bg" x="0" y="0" width="800" height="256" fill="#0d1117" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="gitascii-canvas-bg" x="0" y="0" width="800" height="340" fill="#0d1117" stroke="#252525" stroke-width="1" rx="0" />
       
       
-    <text class="anim-target" x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2" style="animation-delay: 0ms; transform-origin: center;">[ FEATURED REPOSITORIES ]</text>
+      <text class="anim-target" x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2" style="animation-delay: 0ms; transform-origin: center;">[ FEATURED REPOSITORIES ]</text>
+      
+        <g transform="translate(24, 50)">
+          <rect class="anim-target" x="0" y="0" width="370" height="80" fill="#1e1e1e" rx="4"  style="animation-delay: 19ms; transform-origin: center;" />
+          <rect class="anim-target" x="0" y="0" width="4" height="80" fill="github-auto" rx="2"  style="animation-delay: 39ms; transform-origin: center;" />
+          <text class="anim-target" x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="github-auto" style="animation-delay: 58ms; transform-origin: center;">Kuwahara-Filter</text>
+          <text class="anim-target" x="362" y="20" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 77ms; transform-origin: center;">★ 0</text>
+          <text class="anim-target" x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a" style="animation-delay: 97ms; transform-origin: center;">A multi threaded C implementation of ani…</text>
+          
+          
+        </g>
+      
+        <g transform="translate(406, 50)">
+          <rect class="anim-target" x="0" y="0" width="370" height="80" fill="#1e1e1e" rx="4"  style="animation-delay: 116ms; transform-origin: center;" />
+          <rect class="anim-target" x="0" y="0" width="4" height="80" fill="github-auto" rx="2"  style="animation-delay: 135ms; transform-origin: center;" />
+          <text class="anim-target" x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="github-auto" style="animation-delay: 155ms; transform-origin: center;">graphics</text>
+          <text class="anim-target" x="362" y="20" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 174ms; transform-origin: center;">★ 0</text>
+          <text class="anim-target" x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a" style="animation-delay: 194ms; transform-origin: center;">a CPU based raytracer based on raytracin…</text>
+          
+          
+        </g>
+      
+        <g transform="translate(24, 142)">
+          <rect class="anim-target" x="0" y="0" width="370" height="80" fill="#1e1e1e" rx="4"  style="animation-delay: 213ms; transform-origin: center;" />
+          <rect class="anim-target" x="0" y="0" width="4" height="80" fill="github-auto" rx="2"  style="animation-delay: 232ms; transform-origin: center;" />
+          <text class="anim-target" x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="github-auto" style="animation-delay: 252ms; transform-origin: center;">msh</text>
+          <text class="anim-target" x="362" y="20" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 271ms; transform-origin: center;">★ 0</text>
+          <text class="anim-target" x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a" style="animation-delay: 290ms; transform-origin: center;">minimal system shell for linux operating…</text>
+          
+          
+        </g>
+      
+        <g transform="translate(406, 142)">
+          <rect class="anim-target" x="0" y="0" width="370" height="80" fill="#1e1e1e" rx="4"  style="animation-delay: 310ms; transform-origin: center;" />
+          <rect class="anim-target" x="0" y="0" width="4" height="80" fill="github-auto" rx="2"  style="animation-delay: 329ms; transform-origin: center;" />
+          <text class="anim-target" x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="github-auto" style="animation-delay: 348ms; transform-origin: center;">texture-generator</text>
+          <text class="anim-target" x="362" y="20" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 368ms; transform-origin: center;">★ 1</text>
+          <text class="anim-target" x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a" style="animation-delay: 387ms; transform-origin: center;">No description.</text>
+          
+          
+        </g>
+      
+        <g transform="translate(24, 234)">
+          <rect class="anim-target" x="0" y="0" width="370" height="80" fill="#1e1e1e" rx="4"  style="animation-delay: 406ms; transform-origin: center;" />
+          <rect class="anim-target" x="0" y="0" width="4" height="80" fill="github-auto" rx="2"  style="animation-delay: 426ms; transform-origin: center;" />
+          <text class="anim-target" x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="github-auto" style="animation-delay: 445ms; transform-origin: center;">Procedural-Terra…</text>
+          <text class="anim-target" x="362" y="20" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 465ms; transform-origin: center;">★ 1</text>
+          <text class="anim-target" x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a" style="animation-delay: 484ms; transform-origin: center;">No description.</text>
+          
+          
+        </g>
+      
+        <g transform="translate(406, 234)">
+          <rect class="anim-target" x="0" y="0" width="370" height="80" fill="#1e1e1e" rx="4"  style="animation-delay: 503ms; transform-origin: center;" />
+          <rect class="anim-target" x="0" y="0" width="4" height="80" fill="github-auto" rx="2"  style="animation-delay: 523ms; transform-origin: center;" />
+          <text class="anim-target" x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="github-auto" style="animation-delay: 542ms; transform-origin: center;">mandelbulb</text>
+          <text class="anim-target" x="362" y="20" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 561ms; transform-origin: center;">★ 0</text>
+          <text class="anim-target" x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a" style="animation-delay: 581ms; transform-origin: center;">No description.</text>
+          
+          
+        </g>
+      
     
-      <g transform="translate(24, 50)">
-        <rect class="anim-target" x="0" y="0" width="752" height="68" fill="#1e1e1e" rx="4"  style="animation-delay: 38ms; transform-origin: center;" />
-        <rect class="anim-target" x="0" y="0" width="3" height="68" fill="github-auto" rx="1"  style="animation-delay: 75ms; transform-origin: center;" />
-        <text class="anim-target" x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="github-auto" style="animation-delay: 113ms; transform-origin: center;">Kuwahara-Filter</text><text class="anim-target" x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a" style="animation-delay: 150ms; transform-origin: center;">A multi threaded C implementation of anitsotropic Kuwahara filter</text><text class="anim-target" x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="github-auto" style="animation-delay: 188ms; transform-origin: center;">★ 0</text>
-      </g>
-      <g transform="translate(24, 126)">
-        <rect class="anim-target" x="0" y="0" width="752" height="68" fill="#1e1e1e" rx="4"  style="animation-delay: 225ms; transform-origin: center;" />
-        <rect class="anim-target" x="0" y="0" width="3" height="68" fill="github-auto" rx="1"  style="animation-delay: 263ms; transform-origin: center;" />
-        <text class="anim-target" x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="github-auto" style="animation-delay: 300ms; transform-origin: center;">graphics</text><text class="anim-target" x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a" style="animation-delay: 338ms; transform-origin: center;">a CPU based raytracer based on raytracing in one weekend book</text><text class="anim-target" x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="github-auto" style="animation-delay: 375ms; transform-origin: center;">★ 0</text>
-      </g>
-      <g transform="translate(24, 202)">
-        <rect class="anim-target" x="0" y="0" width="752" height="68" fill="#1e1e1e" rx="4"  style="animation-delay: 413ms; transform-origin: center;" />
-        <rect class="anim-target" x="0" y="0" width="3" height="68" fill="github-auto" rx="1"  style="animation-delay: 450ms; transform-origin: center;" />
-        <text class="anim-target" x="12" y="20" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="github-auto" style="animation-delay: 488ms; transform-origin: center;">msh</text><text class="anim-target" x="12" y="38" font-family="'Inter Tight', sans-serif" font-size="10" fill="#7a7a7a" style="animation-delay: 525ms; transform-origin: center;">minimal system shell for linux operating system</text><text class="anim-target" x="12" y="56" font-family="'Inter Tight', sans-serif" font-size="10" fill="github-auto" style="animation-delay: 563ms; transform-origin: center;">★ 0</text>
-      </g>
-  
   
     </g>
   
