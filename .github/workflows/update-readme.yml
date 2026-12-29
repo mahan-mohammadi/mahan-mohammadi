@@ -2,12 +2,11 @@ name: Update profile README
 
 on:
   schedule:
-    - cron: "0 6 * * *"   # daily at 06:00 UTC
-  workflow_dispatch:       # allow manual runs
+    - cron: "0 6 * * *"
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - "README.md"
       - "scripts/**"
       - ".github/workflows/update-readme.yml"
 
@@ -21,24 +20,36 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Update dynamic section
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Update dynamic section and SVG cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_USER: mahan-mohammadi
+          GITHUB_USERNAME: mahan-mohammadi
         run: python scripts/update_readme.py
 
       - name: Commit changes
         run: |
-          git config user.name  "github-actions[bot]"
+          git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --cached --quiet && echo "nothing to commit" && exit 0
+
+          git add README.md assets/github-stats.svg assets/top-languages.svg
+
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+
           git commit -m "chore: auto-update profile README [skip ci]"
           git push
