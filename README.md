@@ -62,6 +62,7 @@ interests = {
   <img src="assets/github-stats.svg" alt="GitHub statistics" height="190">
   <img src="assets/top-languages.svg" alt="Top languages" height="190">
 </p>
+
 ---
 
 <p align="center"><em>Built with curiosity, equations, and a suspicious amount of C.</em></p>
