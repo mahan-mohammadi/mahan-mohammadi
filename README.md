@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/blackhole.gif" alt="spinning ASCII black hole" width="640">
+  <img src="assets/black-hole.gif" alt="spinning ASCII black hole" width="640">
 </h1>
 
 <h3 align="center">exploring the intersection of code, light, mathematics, and physics</h3>
