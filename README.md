@@ -89,7 +89,24 @@ Real-time chroma keying pipeline built around FFmpeg and parallel processing.
 ## `github_activity`
 
 <!-- START:dynamic -->
-_The dynamic section is populated by `.github/workflows/update-readme.yml`._
+**Public repositories:** 44 · **Total stars:** 4
+
+### Top languages
+- **C++** — 37.9% `████████`
+- **C** — 33.7% `███████`
+- **TeX** — 8.1% `██`
+- **Python** — 7.3% `█`
+- **Jupyter Notebook** — 5.3% `█`
+- **HTML** — 3.2% `█`
+
+### Recently updated
+- [mahan-mohammadi](https://github.com/mahan-mohammadi/mahan-mohammadi) — No description · ★ 0 · pushed 2026-12-29
+- [OpenGL_Rasterizer](https://github.com/mahan-mohammadi/OpenGL_Rasterizer) — C++20 real-time OpenGL rendering engine featuring PBR, Toon shading, HDRI, SSAO, FXAA, multiscale... · ★ 0 · pushed 2026-12-28
+- [christmas-ascii-animation](https://github.com/mahan-mohammadi/christmas-ascii-animation) — No description · ★ 0 · pushed 2026-12-28
+- [digital-literacy-design](https://github.com/mahan-mohammadi/digital-literacy-design) — No description · ★ 0 · pushed 2026-12-27
+- [claude_snow](https://github.com/mahan-mohammadi/claude_snow) — A cozy little winter playground sandbox based on claude new christmas effect built with C++ and r... · ★ 0 · pushed 2026-12-24
+
+<sub>Fetched from the GitHub API · updated 2026-12-29 07:34 UTC.</sub>
 <!-- END:dynamic -->
 
 <div align="center">
