@@ -89,24 +89,17 @@ Real-time chroma keying pipeline built around FFmpeg and parallel processing.
 ## `github_activity`
 
 <!-- START:dynamic -->
-**Public repositories:** 44 · **Total stars:** 4
+<p><sub>last update: <b>2026-12-29 07:41 UTC</b></sub></p>
 
-### Top languages
-- **C++** — 37.9% `████████`
-- **C** — 33.7% `███████`
-- **TeX** — 8.1% `██`
-- **Python** — 7.3% `█`
-- **Jupyter Notebook** — 5.3% `█`
-- **HTML** — 3.2% `█`
+**43** original public repos · **4** stars · most often in ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logoColor=white) ![C](https://img.shields.io/badge/C-A80000?style=flat-square&logoColor=white) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-DA5B0B?style=flat-square&logoColor=white) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logoColor=white) ![TeX](https://img.shields.io/badge/TeX-3D6117?style=flat-square&logoColor=white)
 
-### Recently updated
-- [mahan-mohammadi](https://github.com/mahan-mohammadi/mahan-mohammadi) — No description · ★ 0 · pushed 2026-12-29
-- [OpenGL_Rasterizer](https://github.com/mahan-mohammadi/OpenGL_Rasterizer) — C++20 real-time OpenGL rendering engine featuring PBR, Toon shading, HDRI, SSAO, FXAA, multiscale... · ★ 0 · pushed 2026-12-28
-- [christmas-ascii-animation](https://github.com/mahan-mohammadi/christmas-ascii-animation) — No description · ★ 0 · pushed 2026-12-28
-- [digital-literacy-design](https://github.com/mahan-mohammadi/digital-literacy-design) — No description · ★ 0 · pushed 2026-12-27
-- [claude_snow](https://github.com/mahan-mohammadi/claude_snow) — A cozy little winter playground sandbox based on claude new christmas effect built with C++ and r... · ★ 0 · pushed 2026-12-24
+**Recently pushed:**
 
-<sub>Fetched from the GitHub API · updated 2026-12-29 07:36 UTC.</sub>
+- [`OpenGL_Rasterizer`](https://github.com/mahan-mohammadi/OpenGL_Rasterizer) — C++20 real-time OpenGL rendering engine featuring PBR, Toon shading, H…
+- [`christmas-ascii-animation`](https://github.com/mahan-mohammadi/christmas-ascii-animation)
+- [`digital-literacy-design`](https://github.com/mahan-mohammadi/digital-literacy-design)
+- [`claude_snow`](https://github.com/mahan-mohammadi/claude_snow) — A cozy little winter playground sandbox based on claude new christmas …
+- [`SoundAnomaly`](https://github.com/mahan-mohammadi/SoundAnomaly) — Local, self-training acoustic anomaly detection for ESP32-S3-WROOM-1-N…
 <!-- END:dynamic -->
 
 <div align="center">
