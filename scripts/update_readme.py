@@ -1,4 +1,4 @@
-```python
+
 #!/usr/bin/env python3
 """Automatically update the profile README and generate SVG statistics cards."""
 
@@ -415,4 +415,3 @@ if __name__ == "__main__":
     except Exception as error:
         print(f"Updater failed: {error}", file=sys.stderr)
         raise
-```
