@@ -43,17 +43,17 @@ interests = {
 ### `$ ./update --auto` <sub>refreshed by GitHub Actions</sub>
 
 <!-- START:dynamic -->
-<p><sub>last update: <b>2026-12-29 07:39 UTC</b> — the GitHub Action refreshes this section daily</sub></p>
+<p><sub>last update: <b>2026-12-29 07:47 UTC</b></sub></p>
 
-**44** original public repos · **36** stars · most often in ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logoColor=white) ![C](https://img.shields.io/badge/C-A80000?style=flat-square&logoColor=white) ![TeX](https://img.shields.io/badge/TeX-3D6117?style=flat-square&logoColor=white) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logoColor=white)
+**43** original public repos · **4** stars · most often in ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logoColor=white) ![C](https://img.shields.io/badge/C-A80000?style=flat-square&logoColor=white) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-DA5B0B?style=flat-square&logoColor=white) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logoColor=white) ![TeX](https://img.shields.io/badge/TeX-3D6117?style=flat-square&logoColor=white)
 
 **Recently pushed:**
 
-- [`Gargantua`](https://github.com/mahan-mohammadi/Gargantua) — GPU-accelerated black hole renderer with Kerr spacetime
-- [`OpenGL_Rasterizer`](https://github.com/mahan-mohammadi/OpenGL_Rasterizer) — C++20 real-time rendering engine with PBR, SSAO, FXAA, bloom, PCSS
-- [`Reaction-Diffusion-Laboratory`](https://github.com/mahan-mohammadi/Reaction-Diffusion-Laboratory) — reaction–diffusion pattern simulation
-- [`wave_tracer`](https://github.com/mahan-mohammadi/wave_tracer) — wave propagation tracer
-- [`SoundAnomaly`](https://github.com/mahan-mohammadi/SoundAnomaly) — audio anomaly detection
+- [`OpenGL_Rasterizer`](https://github.com/mahan-mohammadi/OpenGL_Rasterizer) — C++20 real-time OpenGL rendering engine featuring PBR, Toon shading, H…
+- [`christmas-ascii-animation`](https://github.com/mahan-mohammadi/christmas-ascii-animation)
+- [`digital-literacy-design`](https://github.com/mahan-mohammadi/digital-literacy-design)
+- [`claude_snow`](https://github.com/mahan-mohammadi/claude_snow) — A cozy little winter playground sandbox based on claude new christmas …
+- [`SoundAnomaly`](https://github.com/mahan-mohammadi/SoundAnomaly) — Local, self-training acoustic anomaly detection for ESP32-S3-WROOM-1-N…
 <!-- END:dynamic -->
 
 ---
