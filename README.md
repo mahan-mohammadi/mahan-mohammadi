@@ -13,7 +13,7 @@
 
 [Website](https://mahan-mohammadi.github.io) · [GitHub](https://github.com/mahan-mohammadi)
 
-<img src="assets/black-hole.gif" alt="Animated ASCII black hole with a glowing accretion disk" width="720" />
+<img src="assets/blackhole.gif" alt="Animated ASCII black hole with a glowing accretion disk" width="720" />
 
 </div>
 
