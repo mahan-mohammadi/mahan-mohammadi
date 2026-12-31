@@ -24,37 +24,37 @@
         
 <text x="24" y="32" class="title">Top Languages</text>
 <text x="24" y="49" class="muted">Distribution by repository primary language</text>
-<rect x="24.00" y="68" width="140.45" height="8" fill="#555555"/>
-<rect x="164.45" y="68" width="140.45" height="8" fill="#f34b7d"/>
-<rect x="304.91" y="68" width="46.82" height="8" fill="#DA5B0B"/>
-<rect x="351.73" y="68" width="37.45" height="8" fill="#3572A5"/>
-<rect x="389.18" y="68" width="9.36" height="8" fill="#3D6117"/>
-<rect x="398.55" y="68" width="9.36" height="8" fill="#e34c26"/>
-<rect x="407.91" y="68" width="9.36" height="8" fill="#89e051"/>
-<rect x="417.27" y="68" width="9.36" height="8" fill="#563d7c"/>
-<circle cx="29" cy="106" r="4" fill="#555555"/>
-<text x="40" y="110" class="label">C</text>
-<text x="214" y="110" class="muted" text-anchor="end">34.1%</text>
-<circle cx="244" cy="106" r="4" fill="#f34b7d"/>
-<text x="255" y="110" class="label">C++</text>
-<text x="429" y="110" class="muted" text-anchor="end">34.1%</text>
+<rect x="24.00" y="68" width="152.26" height="8" fill="#f34b7d"/>
+<rect x="176.26" y="68" width="134.35" height="8" fill="#555555"/>
+<rect x="310.61" y="68" width="44.78" height="8" fill="#DA5B0B"/>
+<rect x="355.39" y="68" width="35.83" height="8" fill="#3572A5"/>
+<rect x="391.22" y="68" width="8.96" height="8" fill="#3D6117"/>
+<rect x="400.17" y="68" width="8.96" height="8" fill="#e34c26"/>
+<rect x="409.13" y="68" width="8.96" height="8" fill="#89e051"/>
+<rect x="418.09" y="68" width="8.96" height="8" fill="#563d7c"/>
+<circle cx="29" cy="106" r="4" fill="#f34b7d"/>
+<text x="40" y="110" class="label">C++</text>
+<text x="214" y="110" class="muted" text-anchor="end">37.0%</text>
+<circle cx="244" cy="106" r="4" fill="#555555"/>
+<text x="255" y="110" class="label">C</text>
+<text x="429" y="110" class="muted" text-anchor="end">32.6%</text>
 <circle cx="29" cy="138" r="4" fill="#DA5B0B"/>
 <text x="40" y="142" class="label">Jupyter Notebook</text>
-<text x="214" y="142" class="muted" text-anchor="end">11.4%</text>
+<text x="214" y="142" class="muted" text-anchor="end">10.9%</text>
 <circle cx="244" cy="138" r="4" fill="#3572A5"/>
 <text x="255" y="142" class="label">Python</text>
-<text x="429" y="142" class="muted" text-anchor="end">9.1%</text>
+<text x="429" y="142" class="muted" text-anchor="end">8.7%</text>
 <circle cx="29" cy="170" r="4" fill="#3D6117"/>
 <text x="40" y="174" class="label">TeX</text>
-<text x="214" y="174" class="muted" text-anchor="end">2.3%</text>
+<text x="214" y="174" class="muted" text-anchor="end">2.2%</text>
 <circle cx="244" cy="170" r="4" fill="#e34c26"/>
 <text x="255" y="174" class="label">HTML</text>
-<text x="429" y="174" class="muted" text-anchor="end">2.3%</text>
+<text x="429" y="174" class="muted" text-anchor="end">2.2%</text>
 <circle cx="29" cy="202" r="4" fill="#89e051"/>
 <text x="40" y="206" class="label">Shell</text>
-<text x="214" y="206" class="muted" text-anchor="end">2.3%</text>
+<text x="214" y="206" class="muted" text-anchor="end">2.2%</text>
 <circle cx="244" cy="202" r="4" fill="#563d7c"/>
 <text x="255" y="206" class="label">CSS</text>
-<text x="429" y="206" class="muted" text-anchor="end">2.3%</text>
+<text x="429" y="206" class="muted" text-anchor="end">2.2%</text>
 <text x="24" y="230" class="muted">Based on GitHub repository primary-language metadata</text>
 </svg>
